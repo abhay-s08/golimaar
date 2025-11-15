@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Golimaar — Movies</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#06b6d4;
+      --muted:#9aa7b2;
+      --text:#e6eef3;
+    }
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,#071021 0%, #071a2a 100%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    header{
+      padding:28px 24px;
+      display:flex;
+      gap:16px;
+      align-items:center;
+      border-bottom:1px solid rgba(255,255,255,0.03);
+      background: linear-gradient(90deg, rgba(255,255,255,0.02), transparent);
+    }
+    .logo{
+      width:44px;
+      height:44px;
+      display:grid;
+      place-items:center;
+      background:var(--accent);
+      color:#042027;
+      font-weight:700;
+      border-radius:8px;
+      box-shadow:0 6px 18px rgba(6,182,212,0.12);
+    }
+    h1{font-size:20px;margin:0}
+    p.lead{margin:4px 0 0;color:var(--muted);font-size:13px}
+    main{padding:28px 24px;max-width:1100px;margin:0 auto}
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(auto-fill,minmax(220px,1fr));
+      gap:18px;
+      margin-top:18px;
+    }
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.006));
+      border-radius:10px;
+      overflow:hidden;
+      transition:transform .18s ease, box-shadow .18s ease;
+      border:1px solid rgba(255,255,255,0.03);
+    }
+    .card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(2,6,23,0.6)}
+    .poster{
+      width:100%;
+      height:330px;
+      object-fit:cover;
+      background:#05121a;
+      display:block;
+    }
+    .meta{
+      padding:12px 14px;
+    }
+    .title-row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+    .title{font-weight:700;font-size:15px;margin:0}
+    .year{font-size:13px;color:var(--muted)}
+    .desc{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.35}
+    footer{padding:22px 24px;color:var(--muted);text-align:center;font-size:13px}
+    @media (max-width:520px){
+      .poster{height:280px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">G</div>
+    <div>
+      <h1>Golimaar — Movies</h1>
+      <p class="lead">A small curated list of movies to get you started.</p>
+    </div>
+  </header>
+
+  <main>
+    <section aria-label="Movie list">
+      <div class="grid">
+        <article class="card">
+          <img class="poster" src="https://via.placeholder.com/400x600?text=The+Shawshank+Redemption" alt="The Shawshank Redemption poster">
+          <div class="meta">
+            <div class="title-row">
+              <h2 class="title">The Shawshank Redemption</h2>
+              <span class="year">1994</span>
+            </div>
+            <p class="desc">Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="poster" src="https://via.placeholder.com/400x600?text=Inception" alt="Inception poster">
+          <div class="meta">
+            <div class="title-row">
+              <h2 class="title">Inception</h2>
+              <span class="year">2010</span>
+            </div>
+            <p class="desc">A skilled thief leads a team into the subconscious to implant an idea — but the deeper they go, the stranger reality becomes.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="poster" src="https://via.placeholder.com/400x600?text=The+Dark+Knight" alt="The Dark Knight poster">
+          <div class="meta">
+            <div class="title-row">
+              <h2 class="title">The Dark Knight</h2>
+              <span class="year">2008</span>
+            </div>
+            <p class="desc">Batman faces his greatest psychological and moral test when the Joker wreaks havoc on Gotham City.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="poster" src="https://via.placeholder.com/400x600?text=Parasite" alt="Parasite poster">
+          <div class="meta">
+            <div class="title-row">
+              <h2 class="title">Parasite</h2>
+              <span class="year">2019</span>
+            </div>
+            <p class="desc">A darkly comic thriller about class, greed and the unexpected ways families adapt to pressure.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="poster" src="https://via.placeholder.com/400x600?text=Interstellar" alt="Interstellar poster">
+          <div class="meta">
+            <div class="title-row">
+              <h2 class="title">Interstellar</h2>
+              <span class="year">2014</span>
+            </div>
+            <p class="desc">A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Tip: Replace the placeholder poster URLs with real images or wire this page to a JSON data file to make it dynamic.
+  </footer>
+</body>
+</html>
